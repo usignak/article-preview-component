@@ -1,0 +1,90 @@
+:root {
+  font-size: 100%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: hsl(210, 46%, 95%);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  font-family: "Manrope", sans-serif;
+  padding: 70px 25px;
+}
+
+.card {
+  width: 100%;
+  max-width: 730px;
+  color: hsl(214, 17%, 51%);
+  background-color: hsl(0, 100%, 100%);
+  border-radius: 10px;
+  display: flex;
+}
+
+.card__item {}
+
+.card__item:first-of-type {
+  
+}
+
+.card__item:last-of-type {
+  
+}
+
+.photo {
+
+}
+
+.wrapper {}
+
+.title {}
+
+.text {}
+
+.author {}
+
+.author img {}
+
+.info {}
+
+.info strong {}
+
+.share {}
+
+.share__btn {}
+
+.share__items {}
+
+.share__items span {}
+
+.list {}
+
+.list li {}
+
+.list a {}
+
+.list img {}
+
+@media screen and (min-width: 800px) {
+  html {
+    height: 100%;
+  }
+
+  body {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .photo {
+    /* aspect-ratio: 4 / 3; */
+  }
+}
